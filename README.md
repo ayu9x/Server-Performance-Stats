@@ -2,6 +2,8 @@
 
 A lightweight Bash script to analyze and display basic server performance statistics. This script is designed to run on any Linux-based server and provides a clear, formatted overview of resource usage.
 
+This project is part of the [roadmap.sh](https://roadmap.sh/projects/server-stats) project series.
+
 ## Features
 
 - **Total CPU Usage**: Real-time aggregate CPU consumption.
